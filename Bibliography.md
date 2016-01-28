@@ -10,6 +10,7 @@
 [scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA); [tool](https://github.com/jiweil/mutli-sense-embedding)
 * T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
 [scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); [tool](http://stanford.edu/~lmthang/bivec/)
+* Sergey Bartunov, Dmitry Kondrashkin, Anton Osokin, Dmitry Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);  [tool](https://github.com/sbos/AdaGram.jl)
 * SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
 
 ## multi-lingual
