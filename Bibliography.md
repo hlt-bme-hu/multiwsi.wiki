@@ -1,7 +1,7 @@
 # multi-prototype embeddings
 
 * EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes
-* A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings per word in vector space
+* A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings per word in vector space https://bitbucket.org/jeevan_shankar/multi-sense-skipgram java
 * X Chen, Z Liu, M Sun (2014) A unified model for word sense representation and disambiguation
 * F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings
 * J Li, D Jurafsky (2015) Do multi-sense embeddings improve natural language understanding?
