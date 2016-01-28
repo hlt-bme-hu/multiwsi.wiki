@@ -1,11 +1,15 @@
 # multi-prototype embeddings
 
 * EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes
-* A Neelakantan, J Shankar, A Passos… (2015) [Efficient non-parametric estimation of multiple embeddings per word in vector space](https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en) https://bitbucket.org/jeevan_shankar/multi-sense-skipgram java
-* X Chen, Z Liu, M Sun (2014) [A unified model for word sense representation and disambiguation](https://scholar.google.hu/scholar?q=X+Chen,+Z+Liu,+M+Sun+%282014%29+A+unified+model+for+word+sense+representation+and+disambiguation&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjJuov86szKAhUC_SwKHbY6DPIQgQMIHDAA)
-* F Tian, H Dai, J Bian, B Gao… (2014) [A probabilistic model for learning multi-prototype word embeddings](https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA)
-* J Li, D Jurafsky (2015) [Do multi-sense embeddings improve natural language understanding?](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA)
-* T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5)
+* A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings per word in vector space [scolar](https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en); [java tool](https://bitbucket.org/jeevan_shankar/multi-sense-skipgram) 
+* X Chen, Z Liu, M Sun (2014) A unified model for word sense representation and disambiguation 
+[scholar](https://scholar.google.hu/scholar?q=X+Chen,+Z+Liu,+M+Sun+%282014%29+A+unified+model+for+word+sense+representation+and+disambiguation&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjJuov86szKAhUC_SwKHbY6DPIQgQMIHDAA)
+* F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings 
+[scholar](https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA)
+* J Li, D Jurafsky (2015) Do multi-sense embeddings improve natural language understanding? 
+[scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA); [tool](https://github.com/jiweil/mutli-sense-embedding)
+* T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
+[scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); [tool](http://stanford.edu/~lmthang/bivec/)
 * SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
 
 ## multi-lingual
