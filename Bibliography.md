@@ -6,19 +6,12 @@
 * F Tian, H Dai, J Bian, B Gao… (2014) [A probabilistic model for learning multi-prototype word embeddings](https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA)
 * J Li, D Jurafsky (2015) [Do multi-sense embeddings improve natural language understanding?](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA)
 * T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5)
+* SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
 
-## and
-
-* H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
-* SK Jauhar, C Dyer, E Hovy (2015) Ontologically Grounded Multi-sense Representation Learning for Semantic Vector Space Models
-
-# embeddings between languages
-
-* T Mikolov, QV Le, I Sutskever (2013) Exploiting similarities among languages for machine translation
-
-# multi-prototype multi-lingual embeddings
+## multi-lingual
 
 * J Guo, W Che, H Wang, T Liu (2014) Learning sense-specific word embeddings by exploiting bilingual resources
+* H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
 
 # not now
 
