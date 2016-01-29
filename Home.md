@@ -4,6 +4,7 @@
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
 [scolar](https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en); 
 [tool: Multi-Sense SkipGram (java)](https://bitbucket.org/jeevan_shankar/multi-sense-skipgram) 
+* TODO http://www.dmtk.io/word2vec_multi.html
 * X Chen, Z Liu, M Sun (2014) A unified model for word sense representation and disambiguation 
 [scholar](https://scholar.google.hu/scholar?q=X+Chen,+Z+Liu,+M+Sun+%282014%29+A+unified+model+for+word+sense+representation+and+disambiguation&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjJuov86szKAhUC_SwKHbY6DPIQgQMIHDAA)
 * F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings 
