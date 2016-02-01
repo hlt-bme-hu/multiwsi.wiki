@@ -18,6 +18,10 @@
 * Topical Word Embeddings (2015) Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
 [paper](http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314)
 [tool](git@github.com:largelymfs/topical_word_embeddings.git)
+* Eric Nalisnick, Sachin Ravi (2016) Infinite Dimensional Word Embeddings
+[paper](http://arxiv.org/abs/1511.05392)
+tool: We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter.
+
 * SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
 
 ## multi-lingual
