@@ -11,7 +11,7 @@ Az utóbbi kettő MPE-t is ad.
 
 * egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t
 * az egyértelműsített korpuszon sima embeddinget tanítani
-* fordítási feladatban tesztelni, hogy MPE-k (az out-of-the-boxok is, de különösen a mienk (az uniformakból összevágott illetve az egyértelműsített korpuszon tanított) jobbak-e szófordításban, mint a simák
+* fordítási feladatban tesztelni, hogy MPE-k (az out-of-the-boxok is, de különösen a mienk (az uniformakból összevágott illetve az egyértelműsített korpuszon tanított)) jobbak-e szófordításban, mint a simák
 
 # egyéb
 
