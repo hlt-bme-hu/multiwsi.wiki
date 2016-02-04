@@ -14,6 +14,7 @@
 [tool: mutli-sense-embedding](https://github.com/jiweil/mutli-sense-embedding)
 * M-Thang Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
   * sentence alignment
+
 [scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); 
 [tool: bivec](http://stanford.edu/~lmthang/bivec/)
 * S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);
