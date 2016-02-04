@@ -20,7 +20,7 @@
 [tool](https://github.com/largelymfs/)
 * Eric Nalisnick, Sachin Ravi (2016) Infinite Dimensional Word Embeddings
 [paper](http://arxiv.org/abs/1511.05392)
-tool: > We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter.
+tool: "We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter."
 * SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
 
 ## multi-lingual
