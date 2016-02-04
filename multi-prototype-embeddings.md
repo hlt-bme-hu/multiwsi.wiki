@@ -15,7 +15,7 @@
 * T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
 [scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); 
 [tool: bivec](http://stanford.edu/~lmthang/bivec/)
-* S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);  
+* S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);
 [tool: AdaGram](https://github.com/sbos/AdaGram.jl)
 * Topical Word Embeddings (2015) Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
 [paper](http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314)
