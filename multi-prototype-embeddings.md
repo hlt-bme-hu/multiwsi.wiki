@@ -34,10 +34,6 @@
 [paper](http://arxiv.org/abs/1511.05392)
 tool: "We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter."
 * J Guo, W Che, H Wang, T Liu (2014) Learning sense-specific word embeddings by exploiting bilingual resources
-
-## multi-lingual training
-
-
 * H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
 
 ## misc
