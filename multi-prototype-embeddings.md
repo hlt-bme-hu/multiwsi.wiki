@@ -12,7 +12,8 @@
 [scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA);
   * There is inference: given learned sense-specific embeddings and global embeddings, calculate the context-based sense embeddings.
 [tool: mutli-sense-embedding](https://github.com/jiweil/mutli-sense-embedding)
-* T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
+* M-Thang Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
+  * sentence alignment
 [scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); 
 [tool: bivec](http://stanford.edu/~lmthang/bivec/)
 * S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);
