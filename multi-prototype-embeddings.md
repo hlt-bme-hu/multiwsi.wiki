@@ -22,7 +22,7 @@
 * Topical Word Embeddings (2015) Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
 [paper](http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314)
 [tool: topical_word_embeddings](https://github.com/largelymfs/topical_word_embeddings)
-
+  * three models
 # not now
 
 ## no tool yet
