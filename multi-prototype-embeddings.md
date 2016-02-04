@@ -12,6 +12,7 @@
 [scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA);
 [tool: mutli-sense-embedding](https://github.com/jiweil/mutli-sense-embedding)
   * There is inference: given learned sense-specific embeddings and global embeddings, calculate the context-based sense embeddings.
+  * two options for training: global precede multi-sense or joint
 * M-Thang Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
   * sentence alignment
 
