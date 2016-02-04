@@ -6,16 +6,19 @@
 [tool: Multi-Sense SkipGram (java)](https://bitbucket.org/jeevan_shankar/multi-sense-skipgram) 
 * F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings, "Skip-Gram Mixture" 
 [scholar](https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA);
-[tool](https://github.com/Microsoft/distributed_skipgram_mixture);
+[tool: distributed_skipgram_mixture](https://github.com/Microsoft/distributed_skipgram_mixture);
 [parallelization](http://www.dmtk.io/word2vec_multi.html) on top of the DMTK parameter server
 * J Li, D Jurafsky (2015) Do multi-sense embeddings improve natural language understanding? 
-[scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA); [tool](https://github.com/jiweil/mutli-sense-embedding)
+[scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA); 
+[tool: mutli-sense-embedding](https://github.com/jiweil/mutli-sense-embedding)
 * T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
-[scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); [tool](http://stanford.edu/~lmthang/bivec/)
-* S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);  [tool](https://github.com/sbos/AdaGram.jl)
+[scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); 
+[tool: bivec](http://stanford.edu/~lmthang/bivec/)
+* S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. [ArXiv preprint](http://arxiv.org/abs/1502.07257);  
+[tool: AdaGram](https://github.com/sbos/AdaGram.jl)
 * Topical Word Embeddings (2015) Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
 [paper](http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314)
-[tool](https://github.com/largelymfs/)
+[tool: topical_word_embeddings](https://github.com/largelymfs/topical_word_embeddings)
 
 # not now
 
