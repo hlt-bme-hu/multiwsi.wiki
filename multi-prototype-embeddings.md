@@ -9,7 +9,8 @@
 [scholar](https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA);
 [tool on the DMTK parameter server: distributed_skipgram_mixture](https://github.com/Microsoft/distributed_skipgram_mixture);
 * J Li, D Jurafsky (2015) Do multi-sense embeddings improve natural language understanding? 
-[scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA); 
+[scholar](https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA);
+  * There is inference: given learned sense-specific embeddings and global embeddings, calculate the context-based sense embeddings.
 [tool: mutli-sense-embedding](https://github.com/jiweil/mutli-sense-embedding)
 * T Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
 [scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); 
