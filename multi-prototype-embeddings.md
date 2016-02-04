@@ -1,6 +1,7 @@
 # multi-prototype embeddings
 
 * EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes
+[project](http://www.socher.org/index.php/Main/ImprovingWordRepresentationsViaGlobalContextAndMultipleWordPrototypes)
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
 [scolar](https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en); 
 [tool: Multi-Sense SkipGram (java)](https://bitbucket.org/jeevan_shankar/multi-sense-skipgram) 
