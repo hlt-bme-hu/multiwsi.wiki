@@ -13,11 +13,6 @@
 <a href="https://github.com/jiweil/mutli-sense-embedding" target="_blank">tool: mutli-sense-embedding</a>
   * There is inference: given learned sense-specific embeddings and global embeddings, calculate the context-based sense embeddings.
   * two options for training: global (hier softmax) precede multi-sense or joint (neg samp)
-* M-Thang Luong, H Pham, CD Manning (2015) Bilingual word representations with monolingual quality in mind
-  * sentence alignment
-
-<a href="https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5" target="_blank">scolar</a>; 
-<a href="http://stanford.edu/~lmthang/bivec/" target="_blank">tool: bivec</a>
 * S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. <a href="http://arxiv.org/abs/1502.07257" target="_blank">ArXiv preprint</a>;
 <a href="https://github.com/sbos/AdaGram.jl" target="_blank">tool: AdaGram</a>
 * Topical Word Embeddings (2015) Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
@@ -37,6 +32,18 @@
 tool: "We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter."
 * J Guo, W Che, H Wang, T Liu (2014) Learning sense-specific word embeddings by exploiting bilingual resources
 * H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
+
+##
+* M-Thang Luong, H Pham, CD Manning (2015) Bilingual word representations with monolingual quality in mind
+  * sentence alignment
+<a href="https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5" target="_blank">scolar</a>; 
+<a href="http://stanford.edu/~lmthang/bivec/" target="_blank">tool: bivec</a>
+* Klementiev et al., 2012; 
+* Hermann and Blunsom, 2014; 
+* Koˇcisk ́y et al., 2014; 
+* Chandar A P et al., 2014; 
+* Gouws et al., 2014
+* or probably more recent ones
 
 ## misc
 
