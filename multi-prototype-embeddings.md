@@ -33,7 +33,8 @@ tool: "We plan on releasing the code on GitHub after the paper is accepted somew
 * J Guo, W Che, H Wang, T Liu (2014) Learning sense-specific word embeddings by exploiting bilingual resources
 * H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
 
-##
+## biling embed
+
 * M-Thang Luong, H Pham, CD Manning (2015) Bilingual word representations with monolingual quality in mind
   * sentence alignment
 <a href="https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5" target="_blank">scolar</a>; 
