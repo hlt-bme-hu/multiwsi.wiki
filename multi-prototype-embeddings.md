@@ -49,7 +49,7 @@ tool: "We plan on releasing the code on GitHub after the paper is accepted somew
 
 ## misc
 
-* * SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
+* SK Jauhar, C Dyer, E Hovy (2015) _Ontologically_ Grounded Multi-sense Representation Learning for Semantic Vector Space Models
 * M Faruqui, Y Tsvetkov, D Yogatama, C Dyer… (2015) Sparse overcomplete word vector representations
 * M Tsubaki, K Duh, M Shimbo, Y Matsumoto (2013) Modeling and Learning Semantic Co-Compositionality through Prototype Projections and Neural Networks.
 * R Chitnis, J DeNero (2015) Variable-length word encodings for neural translation models
