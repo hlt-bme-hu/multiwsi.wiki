@@ -13,7 +13,7 @@
 [tool: mutli-sense-embedding](https://github.com/jiweil/mutli-sense-embedding)
   * There is inference: given learned sense-specific embeddings and global embeddings, calculate the context-based sense embeddings.
   * two options for training: global (hier softmax) precede multi-sense or joint (neg samp)
-* M-Thang Luong, H Pham, CD Manning (2015) [Bilingual word representations with monolingual quality in mind
+* M-Thang Luong, H Pham, CD Manning (2015) Bilingual word representations with monolingual quality in mind
   * sentence alignment
 
 [scolar](https://scholar.google.hu/scholar?cluster=3544136566278989017&hl=en&as_sdt=0,5&sciodt=0,5); 
