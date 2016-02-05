@@ -24,6 +24,7 @@
 <a href="http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314" target="_blank">paper</a>
 <a href="https://github.com/largelymfs/topical_word_embeddings" target="_blank">tool: topical_word_embeddings</a>
   * three models
+  * <a href="https://github.com/makrai/gibbsLDA" target="_blank">gibbsLDA</a>
 
 # not now
 
