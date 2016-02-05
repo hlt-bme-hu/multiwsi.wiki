@@ -29,6 +29,7 @@
 <a href="https://scholar.google.hu/scholar?q=X+Chen,+Z+Liu,+M+Sun+%282014%29+A+unified+model+for+word+sense+representation+and+disambiguation&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjJuov86szKAhUC_SwKHbY6DPIQgQMIHDAA" target="_blank">scholar</a>
 * Eric Nalisnick, Sachin Ravi (2016) Infinite Dimensional Word Embeddings
 <a href="http://arxiv.org/abs/1511.05392" target="_blank">paper</a>
+
 tool: "We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter."
 * J Guo, W Che, H Wang, T Liu (2014) Learning sense-specific word embeddings by exploiting bilingual resources
 * H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
