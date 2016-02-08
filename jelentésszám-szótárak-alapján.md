@@ -1,6 +1,11 @@
 * azt nézzük, hogy egy nyelv egy szavának több célnyelvet nézve átlagosan hány fordítása van
 * pontosabban a fordításoknak a célnyelvben vett perplexitását
-* ha így is túl finomnak tűnik, akkor sima, szóalakembeddingben vett távolság szerint összevonjuk a célnyelvi szavakat
-* a Wikt-ben előfordul, hogy a jó fordítás nem szerepel, csak egy ragozott alakra. Opusban is? Ha igen, akkor tövezni kell.
-* másik ötlet volt a fordítások tisztítására, hogy olyan fordításokra törekedjünk, ahol mindkét szó fordítása egymásnak. De lehet, hogy eleve szimmetrikus a fordítási reláció.
 * sejtés: egy szónak max 4 jelentése van
+
+Bug-ok:
+* A célnyelven sok jelentés van felvéve, amik lényegében szinonimák, nem adnak plusz jelentést, Ezen lehet segíteni ha sima, szóalakembeddingben vett távolság szerint összevonjuk a célnyelvi szavakat
+ * pl: haver (hu): friend, buddy, dude ...
+* a Wikt-ben előfordul, hogy a jó fordítás nem szerepel, csak egy ragozott alakra. Opusban is? Ha igen, akkor tövezni kell.
+* ritka nyelveket kidobni, vagy olyan szavakat, amelynek 5-nél kevesebb nyelven van fordítása.
+* forrásnyelvi ritka szavakat kidobni, Ez ott jön elő, hogy pl. az opusz-ban szerepel a _nuevo_ szó a magyar-angol fordítási pároknál. Ez zaj, de a _nuevo_ ritka szó egy magyar korpuszban így ki lehet szűrni.
+* másik ötlet volt a fordítások tisztítására, hogy olyan fordításokra törekedjünk, ahol mindkét szó fordítása egymásnak. Vagyis megnézni, hogy pl az angol _friend_ szónak milyen magyar fordításai vannak, és azoknak hány vissza-fordítása van még a _friend_-en kívül. Természetesen a _friend_ szónak minden fordításának fordítása a _friend_ is, de lehet más is. Pl: ha a _barát_ fordítása a _dude_, de a _dude_ magyar fordítása nem csak a _barát_, akkor az gyanús.
