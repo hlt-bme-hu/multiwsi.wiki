@@ -16,11 +16,12 @@
   * two options for training: global (hier softmax) precede multi-sense or joint (neg samp)
 * S Bartunov, D Kondrashkin, A Osokin, D Vetrov (2015) Breaking Sticks and Ambiguities with Adaptive Skip-gram. <a href="http://arxiv.org/abs/1502.07257" target="_blank">ArXiv preprint</a>;
 <a href="https://github.com/sbos/AdaGram.jl" target="_blank">tool: AdaGram</a>
-* Topical Word Embeddings (2015) Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
-<a href="http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314" target="_blank">paper</a>
-<a href="https://github.com/largelymfs/topical_word_embeddings" target="_blank">tool: topical_word_embeddings</a>
-  * three models
-  * <a href="https://github.com/makrai/gibbsLDA" target="_blank">gibbsLDA</a>
+* Topical Word Embeddings (2015) 
+Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
+  <a href="http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314" target="_blank">paper</a>
+  <a href="https://github.com/largelymfs/topical_word_embeddings" target="_blank">tool: topical_word_embeddings</a>
+    * three models, the first seems the best
+    * before embedding training, you need to run  <a href="https://github.com/makrai/gibbsLDA" target="_blank">gibbsLDA</a>
 
 # not now
 
