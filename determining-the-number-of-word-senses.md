@@ -1,3 +1,5 @@
+This page is in Hungarian. English translation is planned just after the ACL submission 29 Feb. If you need it, please let us know, e.g. makrai.hlt@gmail.com
+
 * azt nézzük, hogy egy nyelv egy szavának több célnyelvet nézve átlagosan hány fordítása van
 * pontosabban a fordításoknak a célnyelvben vett perplexitását
 * sejtés: egy szónak max 4 jelentése van
