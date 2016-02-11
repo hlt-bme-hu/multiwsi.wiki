@@ -1,3 +1,5 @@
+This page is in Hungarian. English translation is planned just after the ACL submission 29 Feb. If you need it, please let us know, e.g. makrai.hlt@gmail.com
+
 # módszerek a jelentések számának megállapítására
 
 * (Gábor) egynyelvű szótárból venni 
