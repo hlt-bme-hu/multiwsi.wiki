@@ -1,6 +1,6 @@
 # multi-prototype embeddings
 
-* EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes
+* EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes, [more recent repo](https://github.com/antonyms/CMultiVec)
 <a href="http://www.socher.org/index.php/Main/ImprovingWordRepresentationsViaGlobalContextAndMultipleWordPrototypes" target="_blank">project</a>
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
 <a href="https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en" target="_blank">scolar</a>; 
