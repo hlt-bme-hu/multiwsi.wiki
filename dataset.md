@@ -1,11 +1,10 @@
-### Webcorpus
+## Corpus
+* Webcorpus `/mnt/store/home/makrai/data/language/hungarian/corp/webcorp/`
+* UMBC Webbase `/mnt/store/hlt/Language/English/Crawl/UMBC_Webbase/`
 
-- `/mnt/store/home/makrai/data/language/hungarian/corp/webcorp/`
+## biling dictionary:
+- Opus/ http://opus.lingfil.uu.se/
+- Wiktionary
+- groom on store
 
-### UMBC Webbase
-
-- `/mnt/store/hlt/Language/English/Crawl/UMBC_Webbase/`
-
-### Opus
-TODO: groom on store
-- http://opus.lingfil.uu.se/
+## 
