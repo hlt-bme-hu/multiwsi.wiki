@@ -7,4 +7,4 @@
 - Wiktionary
 - groom on store
 
-## 
+## [Swadesh list](https://en.wikipedia.org/wiki/Swadesh_list)
