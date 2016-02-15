@@ -2,7 +2,7 @@ This page is in Hungarian. English translation is planned just after the ACL sub
 
 * azt nézzük, hogy egy nyelv egy szavának több célnyelvet nézve átlagosan hány fordítása van
 * pontosabban a fordításoknak a célnyelvben vett perplexitását
-* sejtés: egy szónak max 4 jelentése van
+* we restrict ourselves to source words having non-0-frequency translations in at least 5 languages
 
 Bug-ok:
 * A célnyelven sok jelentés van felvéve, amik lényegében szinonimák, nem adnak plusz jelentést, Ezen lehet segíteni ha sima, szóalakembeddingben vett távolság szerint összevonjuk a célnyelvi szavakat
