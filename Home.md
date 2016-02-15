@@ -11,7 +11,8 @@ This page is in Hungarian in part. English translation is planned just after the
 
 # további lépések
 
-* compare the distribution of words with different numbers of senses
+* compare the distribution of words sense numbers
+  * parametric families of distribution: [gamma](https://en.wikipedia.org/wiki/Gamma_distribution) and [beta](https://en.wikipedia.org/wiki/Beta_distribution) distribution
 * compare the ambiguity levels of each word form by different sources
 * translation from MPE
   * preproc: egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t
