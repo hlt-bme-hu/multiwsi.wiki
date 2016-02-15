@@ -2,7 +2,8 @@
 
 * EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes
 <a href="http://www.socher.org/index.php/Main/ImprovingWordRepresentationsViaGlobalContextAndMultipleWordPrototypes" target="_blank">project</a>;
-<a href="https://github.com/antonyms/CMultiVec target="_blank">more recent repo</a>
+<a href="https://github.com/antonyms/CMultiVec" target="_blank">more recent repo</a>;
+<a href="https://github.com/kornai/paper/blob/master/Notes/tool/huang_2012.md" target="_blank">CMultiVec howto</a>
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
 <a href="https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en" target="_blank">scolar</a>; 
 <a href="https://bitbucket.org/jeevan_shankar/multi-sense-skipgram" target="_blank">tool: Multi-Sense SkipGram (java)</a> 
