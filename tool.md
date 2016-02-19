@@ -6,7 +6,7 @@
 <a href="https://github.com/kornai/paper/blob/master/Notes/tool/huang_2012.md" target="_blank">CMultiVec howto</a>
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
 <a href="https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en" target="_blank">scolar</a>; 
-<a href="https://bitbucket.org/jeevan_shankar/multi-sense-skipgram" target="_blank">tool: Multi-Sense SkipGram (java)</a> 
+<a href="https://bitbucket.org/makrai/multi-sense-skipgram" target="_blank">tool: Multi-Sense SkipGram (java)</a> 
 * F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings, "Skip-Gram Mixture" 
 <a href="https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA" target="_blank">scholar</a>;
 <a href="https://github.com/Microsoft/distributed_skipgram_mixture" target="_blank">tool on the DMTK parameter server: distributed_skipgram_mixture</a>;
