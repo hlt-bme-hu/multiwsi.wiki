@@ -6,7 +6,7 @@ This page is in Hungarian in part. English translation is planned just after the
   * the number of senses attributed by the lexicographers
   * comparing 4lang graphs of different meanings
 * (Gábor) [from bilingual dictionaries](https://github.com/makrai/multiwsi/wiki/ambiguity-level-from-bilingual-dictionaries)
-* (Dávid és Marci) with non-uniform [multi-prototype embeddings (MPE)](../multi-prototype-embeddings)
+* (Dávid és Marci) with non-uniform [multi-prototype embeddings (MPE)](../tool)
 * attic: (Dávid és Marci) különböző _k_ jelentésszámokkal _k_-uniform vagy max _k_ jelentést tartalmazó embedding tanítani, és azt vizsgálni, hogy a több jelentés jobban leírja-e az adatot
 
 # további lépések
