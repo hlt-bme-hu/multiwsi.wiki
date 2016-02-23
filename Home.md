@@ -17,7 +17,7 @@ This page is in Hungarian in part. English translation is planned just after the
 * translation from MPE
   * preproc: egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t
   * az egyértelműsített korpuszon sima embeddinget tanítani
-  * tesztelni, hogy MPE-k (az out-of-the-boxok is, de különösen a mienk: az uniformakból összevágott illetve az egyértelműsített korpuszon tanított) jobbak-e szófordításban, mint a simák
+  * tesztelni, hogy MPE-k jobbak-e szófordításban, mint a simák
 
 # graph of word senses
 
