@@ -20,7 +20,7 @@
 * Topical Word Embeddings (2015) 
 Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
   <a href="http://www.aaai.org/ocs/index.php/AAAI/AAAI15/paper/view/9314" target="_blank">paper</a>
-  <a href="https://github.com/largelymfs/topical_word_embeddings" target="_blank">tool: topical_word_embeddings</a>
+  <a href="https://github.com/makrai/topical_word_embeddings" target="_blank">tool: topical_word_embeddings</a>
     * before training the embedding, you need to run  <a href="https://github.com/makrai/gibbsLDA" target="_blank">gibbsLDA</a>
     * three models. In TWE-1 and 3 there is a bug, but TWE-2 works with a little modification. Best results are repoted for TWE-1.
 
