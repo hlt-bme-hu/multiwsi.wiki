@@ -7,9 +7,6 @@
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
 <a href="https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en" target="_blank">scolar</a>; 
 <a href="https://bitbucket.org/makrai/multi-sense-skipgram" target="_blank">tool: Multi-Sense SkipGram (java)</a> 
-* F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings, "Skip-Gram Mixture" 
-<a href="https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA" target="_blank">scholar</a>;
-<a href="https://github.com/Microsoft/distributed_skipgram_mixture" target="_blank">tool on the DMTK parameter server: distributed_skipgram_mixture</a>;
 * J Li, D Jurafsky (2015) Do multi-sense embeddings improve natural language understanding? 
 <a href="https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA" target="_blank">scholar</a>;
 <a href="https://github.com/jiweil/mutli-sense-embedding" target="_blank">tool: mutli-sense-embedding</a>
@@ -37,6 +34,9 @@ Yang Liu, Zhiyuan Liu, Tat-Seng Chua, Maosong Sun
 tool: "We plan on releasing the code on GitHub after the paper is accepted somewhere.  The ICLR notification date is Feb 4th, so if all goes well, shortly thereafter."
 * J Guo, W Che, H Wang, T Liu (2014) Learning sense-specific word embeddings by exploiting bilingual resources
 * H Wu, D Dong, W He, X Hu, D Yu… (2014) Improve statistical machine translation with context-sensitive bilingual semantic embedding model
+* F Tian, H Dai, J Bian, B Gao… (2014) A probabilistic model for learning multi-prototype word embeddings, "Skip-Gram Mixture" 
+<a href="https://scholar.google.hu/scholar?q=F+Tian,+H+Dai,+J+Bian,+B+Gao%E2%80%A6+%282014%29+A+probabilistic+model+for+learning+multi-prototype+word+embeddings&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwi038eF68zKAhUFBSwKHXSGDTEQgQMIHDAA" target="_blank">scholar</a>;
+<a href="https://github.com/Microsoft/distributed_skipgram_mixture" target="_blank">tool on the DMTK parameter server: distributed_skipgram_mixture</a>;
 
 ## biling embed
 
