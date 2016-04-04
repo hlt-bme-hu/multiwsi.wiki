@@ -1,6 +1,6 @@
-This page is in Hungarian in part. English translation is planned just after the ACL submission 29 Feb. If you need it, please let us know, e.g. makrai.hlt@gmail.com
+# Overview of the project
 
-# determining the number of word senses
+## determining the number of word senses
 
 * (Gábor) from monolingual dictionaries (Longman, Collins)
   * the number of senses attributed by the lexicographers
@@ -12,12 +12,11 @@ This page is in Hungarian in part. English translation is planned just after the
 # további lépések
 
 * compare the distribution of words sense numbers
-  * parametric families of distribution: [gamma](https://en.wikipedia.org/wiki/Gamma_distribution) and [beta](https://en.wikipedia.org/wiki/Beta_distribution) distribution
-* compare the ambiguity levels of each word form by different sources
+  * parametric families of distributions: [gamma](https://en.wikipedia.org/wiki/Gamma_distribution) and [beta](https://en.wikipedia.org/wiki/Beta_distribution) distribution
+* analyze the connection between the ambiguity level of each word computed form different sources
 * translation from MPE
-  * preproc: egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t
-  * az egyértelműsített korpuszon sima embeddinget tanítani
-  * tesztelni, hogy MPE-k jobbak-e szófordításban, mint a simák
+  * test whether they are better than single-prototype embeddings
+  * attic: egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t, majd az egyértelműsített korpuszon sima embeddinget tanítani
 
 # graph of word senses
 
