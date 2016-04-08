@@ -9,7 +9,7 @@
 * (Dávid és Marci) with non-uniform [multi-prototype embeddings (MPE)](https://github.com/makrai/multiwsi/wiki/tool)
 * attic: (Dávid és Marci) különböző _k_ jelentésszámokkal _k_-uniform vagy max _k_ jelentést tartalmazó embedding tanítani, és azt vizsgálni, hogy a több jelentés jobban leírja-e az adatot
 
-# további lépések
+# further steps
 
 * compare the distribution of words sense numbers
   * parametric families of distributions: [gamma](https://en.wikipedia.org/wiki/Gamma_distribution) and [beta](https://en.wikipedia.org/wiki/Beta_distribution) distribution
