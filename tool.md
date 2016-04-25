@@ -2,12 +2,10 @@
 
 * EH Huang, R Socher, CD Manning, AY Ng (2012) Improving word representations via global context and multiple word prototypes
 <a href="http://www.socher.org/index.php/Main/ImprovingWordRepresentationsViaGlobalContextAndMultipleWordPrototypes" target="_blank">project</a>;
-<a href="https://github.com/antonyms/CMultiVec" target="_blank">more recent repo</a>;
-<a href="https://github.com/kornai/paper/blob/master/Notes/tool/huang_2012.md" target="_blank">CMultiVec howto</a>
+<a href="https://github.com/antonyms/CMultiVec" target="_blank">more recent repo (CMultiVec)</a>;
+<a href="https://github.com/kornai/paper/blob/master/Notes/tool/huang_2012.md" target="_blank">CMultiVec howto by Dávid</a>
 * A Neelakantan, J Shankar, A Passos… (2015) Efficient non-parametric estimation of multiple embeddings... 
-<a href="https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en" target="_blank">scolar</a>;
-<a href="https://people.cs.umass.edu/~arvind/emnlp2014wordvectors" target="_blank">project</a>;  
-<a href="https://bitbucket.org/makrai/multi-sense-skipgram" target="_blank">tool: Multi-Sense SkipGram (java)</a> 
+<a href="https://scholar.google.hu/scholar?cites=4125050961423499290&as_sdt=2005&sciodt=0,5&hl=en" target="_blank">scolar</a>; <a href="https://people.cs.umass.edu/~arvind/emnlp2014wordvectors" target="_blank">project</a>; <a href="https://bitbucket.org/makrai/multi-sense-skipgram" target="_blank">tool: Multi-Sense SkipGram (java)</a> 
 * J Li, D Jurafsky (2015) Do multi-sense embeddings improve natural language understanding? 
 <a href="https://scholar.google.hu/scholar?q=J+Li,+D+Jurafsky+%282015%29+Do+multi-sense+embeddings+improve+natural+language+understanding%3F&hl=en&as_sdt=0&as_vis=1&oi=scholart&sa=X&ved=0ahUKEwjay-qL68zKAhVDiywKHXHLAEoQgQMIHDAA" target="_blank">scholar</a>;
 <a href="https://github.com/jiweil/mutli-sense-embedding" target="_blank">tool: mutli-sense-embedding</a>
