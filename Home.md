@@ -11,9 +11,10 @@
 
 # further steps
 
+* correlation between the ambiguity level of each word computed form different sources. Dávid: KL-t? 
+vagy spearmant? végülis mindkettőnek van valamennyi értelme, bár utóbbinak talán nem olyan sok
 * compare the distribution of words sense numbers
   * parametric families of distributions: [gamma](https://en.wikipedia.org/wiki/Gamma_distribution) and [beta](https://en.wikipedia.org/wiki/Beta_distribution) distribution
-* analyze the connection between the ambiguity level of each word computed form different sources
 * translation from MPE
   * test whether they are better than single-prototype embeddings
   * attic: egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t, majd az egyértelműsített korpuszon sima embeddinget tanítani
