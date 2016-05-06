@@ -1,10 +1,10 @@
-|                    | hu embed | has global | is adaptive | corr computed | trans done |
-|--------------------|----------|------------|-------------|---------------|------------|
-| CMultiVec          |          |            |             |               |            |
-| Neelakantan        |          |            |             |               |            |
-| jiweil/mutli       |          |            |             |               |            |
-| adagram            |          |            |             |               |            |
-| Topical (LDA)      |          |            |             |               |            |
+|                    | hu embed | en embed | has global | is adaptive | corr computed | trans done |
+|--------------------|----------|----------|------------|-------------|---------------|------------|
+| CMultiVec          |          |          |            |             |               |            |
+| Neelakantan        |          |          |            |             |               |            |
+| jiweil/mutli       |          |          |            |             |               |            |
+| adagram            |          |          |            |             |               |            |
+| Topical (LDA)      |          |          |            |             |               |            |
 
 ## number of homonyms in monoling dict
 
