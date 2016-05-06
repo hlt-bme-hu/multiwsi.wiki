@@ -1,7 +1,7 @@
 |                    | hu embed | en embed | has global | is adaptive | corr computed | trans done |
 |--------------------|----------|----------|------------|-------------|---------------|------------|
-| CMultiVec          |          |          |            |             |               |            |
-| Neelakantan        |          |          |            |             |               |            |
+| CMultiVec          |          | umbc     |            |             |               |            |
+| Neelakantan        |          | umbc     |            |             |               |            |
 | jiweil/mutli       |          |          |            |             |               |            |
 | adagram            |          |          |            |             |               |            |
 | Topical (LDA)      |          |          |            |             |               |            |
