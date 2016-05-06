@@ -12,4 +12,10 @@
 * /mnt/store/hlt/Language/Hungarian/Embed
 * /mnt/store/hlt/Language/English/Embed
 
+## number of senses
+
+mindegyik módszer ad a szótár minden éleméhez egy pozitív egész számot, és ezek hogyan korrelálnák
+
+adatok: nessie:/home/gaebor/multi-wsi/hom
+
 ## [Swadesh list](https://en.wikipedia.org/wiki/Swadesh_list)
