@@ -4,7 +4,7 @@
 | Neelakantan        |          |            |             |               |            |
 | jiweil/mutli       |          |            |             |               |            |
 | adagram            |          |            |             |               |            |
-| Topical (gibbsLDA) |          |            |             |               |            |
+| Topical (LDA)      |          |            |             |               |            |
 
 ## number of homonyms in monoling dict
 
