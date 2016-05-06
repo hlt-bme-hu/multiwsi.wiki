@@ -4,7 +4,12 @@ This page is in Hungarian. English translation is planned just after the ACL sub
 * pontosabban a fordításoknak a célnyelvben vett perplexitását
 * we restrict ourselves to source words having non-0-frequency translations in at least 5 languages
 
-Bug-ok:
+## results
+
+mindegyik módszer ad a szótár minden éleméhez egy pozitív egész számot, és ezek hogyan korrelálnák.
+adatok: `nessie:/home/gaebor/multi-wsi/hom`
+
+## Bug-ok:
 * A célnyelven sok jelentés van felvéve, amik lényegében szinonimák, nem adnak plusz jelentést, Ezen lehet segíteni ha sima, szóalakembeddingben vett távolság szerint összevonjuk a célnyelvi szavakat
  * pl: haver (hu): friend, buddy, dude ...
 * a Wikt-ben előfordul, hogy a jó fordítás nem szerepel, csak egy ragozott alakra. Opusban is? Ha igen, akkor tövezni kell.
