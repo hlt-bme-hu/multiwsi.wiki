@@ -3,9 +3,9 @@
 | CMultiVec          |          | umbc     |            |             |               |            |
 | Neelakantan        | wk       | umbc     |            |             |               |            |
 | jiweil/mutli       | wk       |          |            |             |               |            |
-| adagram            | wk,mnsz |          |            |             |               |            |
+| adagram            | wk,mnsz  |          |            |             |               |            |
 | Topical (LDA)      |          |          |            |             |               |            |
 
-## number of homonyms in monoling dict
-
-`nessie:/home/gaebor/multi-wsi/hom`
+## number of senses
+* correlations az adat és a scriptek, amin alapulnak: /mnt/store/hlt/Work/MultiWSI
+* a hom könyvtár alatt vannak a file-ok a jelentésszámokkal (korábban? itt volt: `nessie:/home/gaebor/multi-wsi/hom`)
