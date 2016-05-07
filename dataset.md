@@ -7,9 +7,9 @@
 - Wiktionary
 - groom on store
 
-## Embed (single sense)
+## Embed single sense(/MSE)
 
-* /mnt/store/hlt/Language/Hungarian/Embed
-* /mnt/store/hlt/Language/English/Embed
+* /mnt/store/hlt/Language/Hungarian/Embed(/multiprot)
+* /mnt/store/hlt/Language/English/Embed(/multiprot)
 
 ## [Swadesh list](https://en.wikipedia.org/wiki/Swadesh_list)
