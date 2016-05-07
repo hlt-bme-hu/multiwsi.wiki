@@ -8,10 +8,11 @@
 | Topical (LDA)      |          |          |            |             | | 
 
 ## correlations
+correlations of the number of meanings
 ### hu
 |                    | CMultiVec     | Neelakantan | jiweil | adagram | Topical (LDA) |
 |--------------------|---------------|-------------|--------|---------|---------------|
-| CMultiVec          | raw/orth/lin  |             |        |         |               |
+| CMultiVec          |               |             |        |         |               |
 | Neelakantan        |               |             |        |         |               |
 | jiweil             |               |             |        |         |               |
 | Topical (LDA)      |               |             |        |         |               |
@@ -19,7 +20,7 @@
 ### en
 |                    | CMultiVec     | Neelakantan | jiweil | adagram | Topical (LDA) |
 |--------------------|---------------|-------------|--------|---------|---------------|
-| CMultiVec          | raw/orth/lin  |             |        |         |               |
+| CMultiVec          |               |             |        |         |               |
 | Neelakantan        |               |             |        |         |               |
 | jiweil             |               |             |        |         |               |
 | Topical (LDA)      |               |             |        |         |               |
