@@ -18,6 +18,7 @@ vagy spearmant? végülis mindkettőnek van valamennyi értelme, bár utóbbinak
 * translation from MPE
   * test whether they are better than single-prototype embeddings
   * attic: egyértelműsítő cimkékkel ellátni egy korpuszt, például a _UMBC WebBase corpus_ t, majd az egyértelműsített korpuszon sima embeddinget tanítani
+* Alexander Panchenko (2016) Best of Both Worlds: Making Word Sense Embeddings Interpretable
 
 # graph of word senses
 
