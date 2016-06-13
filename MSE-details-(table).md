@@ -3,8 +3,8 @@
 |--------------------|----------|------|----|------------|-------------|----------|
 | CMultiVec          | wk       | huang12 downloaded | [umbc](/mnt/store/ndavid/LM/Others/CMultiVec3/huang/corpus_en) same as [here?](/mnt/store/hlt/Language/English/Embed/multiprot/CMultiVec/umbc)| no but init | no | yes |
 | Neelakantan        | wk       | downloaded |[umbc](/mnt/store/hlt/Language/English/Embed/multiprot/neelakantan)    | yes  | yes | N/A | 
-| jiweil/mutli       | [wk](/mnt/store/hlt/Language/Hungarian/Embed/multiprot/jiweil/webkorp) | email sent on 13 June | | yes | yes | no |
-| adagram            | wk,mnsz  | no (email sent in May, no answer) | | to compute from julia binary | yes | julia |
+| jiweil/mutli       | [wk](/mnt/store/hlt/Language/Hungarian/Embed/multiprot/jiweil/webkorp) | email sent on 13 June | TODO makrai | yes | yes | no |
+| adagram            | wk,mnsz  | no (email sent in May, no answer) | TODO makrai | to compute from julia binary | yes | julia |
 | Topical (LDA)      |          |          | |            |             | | 
 
 ## number of senses
